@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-26T11:09:20.050Z",
+  "fetchedAt": "2026-12-27T11:18:23.130Z",
   "login": "rexade",
   "since": 2018,
   "year": 2026,
@@ -14,9 +14,9 @@
   "totalContributions": 447,
   "streak": {
     "current": {
-      "days": 1,
-      "start": "2026-12-25",
-      "end": "2026-12-25"
+      "days": 0,
+      "start": null,
+      "end": null
     },
     "longest": {
       "days": 4,
